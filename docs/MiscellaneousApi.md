@@ -527,11 +527,11 @@ No authorization required
 
 <a id="getInfoPush"></a>
 # **getInfoPush**
-> List&lt;InfoPush&gt; getInfoPush(require, include)
+> List&lt;InfoPush&gt; getInfoPush(require, include, discover)
 
 Show Information Notices
 
-IPS (Info Push System) is a system for VRChat to push out dynamic information to the client. This is primarily used by the Quick-Menu info banners, but can also be used to e.g. alert you to update your game to the latest version.  &#x60;include&#x60; is used to query what Information Pushes should be included in the response. If include is missing or empty, then no notices will normally be returned. This is an \&quot;any of\&quot; search.  &#x60;require&#x60; is used to limit what Information Pushes should be included in the response. This is usually used in combination with &#x60;include&#x60;, and is an \&quot;all of\&quot; search.
+IPS (Info Push System) is a system for VRChat to push out dynamic information to the client. This is primarily used by the Quick-Menu info banners, but can also be used to e.g. alert you to update your game to the latest version.
 
 ### Example
 ```java
@@ -555,10 +555,11 @@ public class Example {
     //authCookie.setApiKeyPrefix("Token");
 
     MiscellaneousApi apiInstance = new MiscellaneousApi(defaultClient);
-    String require = "require_example"; // String | Tags to include (comma-separated). All of the tags needs to be present.
-    String include = "include_example"; // String | Tags to include (comma-separated). Any of the tags needs to be present.
+    List<String> require = Arrays.asList(); // List<String> | Filter by tags. An entry needs all of them.
+    List<String> include = Arrays.asList(); // List<String> | Filter by tags. An entry needs at least one of them.
+    Boolean discover = true; // Boolean | 
     try {
-      List<InfoPush> result = apiInstance.getInfoPush(require, include);
+      List<InfoPush> result = apiInstance.getInfoPush(require, include, discover);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling MiscellaneousApi#getInfoPush");
@@ -575,8 +576,9 @@ public class Example {
 
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
-| **require** | **String**| Tags to include (comma-separated). All of the tags needs to be present. | [optional] |
-| **include** | **String**| Tags to include (comma-separated). Any of the tags needs to be present. | [optional] |
+| **require** | [**List&lt;String&gt;**](String.md)| Filter by tags. An entry needs all of them. | |
+| **include** | [**List&lt;String&gt;**](String.md)| Filter by tags. An entry needs at least one of them. | |
+| **discover** | **Boolean**|  | [optional] |
 
 ### Return type
 

@@ -1790,9 +1790,9 @@ public class Example {
     Integer offset = 56; // Integer | A zero-based offset from the default object sorting from where search results start.
     OffsetDateTime startDate = OffsetDateTime.now(); // OffsetDateTime | The start date of the search range.
     OffsetDateTime endDate = OffsetDateTime.now(); // OffsetDateTime | The end date of the search range.
-    String actorIds = "actorIds_example"; // String | The comma-separated actor ids to search for.
-    String eventTypes = "eventTypes_example"; // String | The comma-separated event types to search for.
-    String targetIds = "targetIds_example"; // String | The comma-separated target ids to search for.
+    List<String> actorIds = Arrays.asList(); // List<String> | Filter by the users who performed the action.
+    List<String> eventTypes = Arrays.asList(""group.update""); // List<String> | Filter by event type.
+    List<String> targetIds = Arrays.asList(); // List<String> | Filter by the IDs the actions were taken on.
     try {
       PaginatedGroupAuditLogList result = apiInstance.getGroupAuditLogs(groupId, n, offset, startDate, endDate, actorIds, eventTypes, targetIds);
       System.out.println(result);
@@ -1816,9 +1816,9 @@ public class Example {
 | **offset** | **Integer**| A zero-based offset from the default object sorting from where search results start. | [optional] |
 | **startDate** | **OffsetDateTime**| The start date of the search range. | [optional] |
 | **endDate** | **OffsetDateTime**| The end date of the search range. | [optional] |
-| **actorIds** | **String**| The comma-separated actor ids to search for. | [optional] |
-| **eventTypes** | **String**| The comma-separated event types to search for. | [optional] |
-| **targetIds** | **String**| The comma-separated target ids to search for. | [optional] |
+| **actorIds** | [**List&lt;String&gt;**](String.md)| Filter by the users who performed the action. | [optional] |
+| **eventTypes** | [**List&lt;String&gt;**](String.md)| Filter by event type. | [optional] |
+| **targetIds** | [**List&lt;String&gt;**](String.md)| Filter by the IDs the actions were taken on. | [optional] |
 
 ### Return type
 
@@ -1837,6 +1837,7 @@ public class Example {
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** |  |  -  |
+| **400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
 | **403** | Error response when trying to perform operations on a group you are not member of. |  -  |
 | **404** | The requested resource does not exist. The message varies by resource and by route, and only some name the id. Worlds sometimes answer &#x60;model &lt;worldId&gt; not found&#x60; instead of &#x60;World &lt;worldId&gt; not found&#x60;. |  -  |
