@@ -226,7 +226,7 @@ public class Example {
 
 <a id="getUserPrints"></a>
 # **getUserPrints**
-> List&lt;Print&gt; getUserPrints(userId)
+> List&lt;Print&gt; getUserPrints(userId, n, offset)
 
 Get Own Prints
 
@@ -255,8 +255,10 @@ public class Example {
 
     PrintsApi apiInstance = new PrintsApi(defaultClient);
     String userId = "userId_example"; // String | Must be a valid user ID.
+    Integer n = 56; // Integer | The number of prints to return.
+    Integer offset = 56; // Integer | A zero-based offset from the default object sorting from where search results start.
     try {
-      List<Print> result = apiInstance.getUserPrints(userId);
+      List<Print> result = apiInstance.getUserPrints(userId, n, offset);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling PrintsApi#getUserPrints");
@@ -274,6 +276,8 @@ public class Example {
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
 | **userId** | **String**| Must be a valid user ID. | |
+| **n** | **Integer**| The number of prints to return. | [optional] |
+| **offset** | **Integer**| A zero-based offset from the default object sorting from where search results start. | [optional] |
 
 ### Return type
 
@@ -292,6 +296,7 @@ public class Example {
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** |  |  -  |
+| **400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
 | **403** | Error response when trying to request another user&#39;s prints. |  -  |
 
