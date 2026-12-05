@@ -19,6 +19,7 @@
 |**imageUrl** | **String** |  |  |
 |**isHypeTrainEligible** | **Boolean** |  |  [optional] |
 |**labsPublicationDate** | **String** |  |  |
+|**majorUpdatedAt** | **OffsetDateTime** |  |  |
 |**name** | **String** |  |  |
 |**occupants** | **Integer** |  |  |
 |**organization** | **String** |  |  |

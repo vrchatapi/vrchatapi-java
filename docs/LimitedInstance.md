@@ -22,6 +22,7 @@
 |**friendOccupants** | **List&lt;Object&gt;** |  |  |
 |**full** | **Boolean** |  |  |
 |**groupAccessType** | **GroupAccessType** |  |  [optional] |
+|**hasCapacityForYou** | **Boolean** |  |  [optional] |
 |**id** | **String** | InstanceID can be \&quot;offline\&quot; on User profiles if you are not friends with that user and \&quot;private\&quot; if you are friends and user is in private instance. |  |
 |**instanceId** | **String** | InstanceID can be \&quot;offline\&quot; on User profiles if you are not friends with that user and \&quot;private\&quot; if you are friends and user is in private instance. |  |
 |**languageRatio** | **Map&lt;String, Object&gt;** |  |  |

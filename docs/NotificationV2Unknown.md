@@ -36,7 +36,7 @@
 |**updatedAt** | **OffsetDateTime** |  |  |
 |**version** | **Integer** |  |  |
 |**data** | [**NotificationV2Data**](NotificationV2Data.md) |  |  |
-|**type** | **NotificationV2Type** |  |  |
+|**type** | **String** |  |  |
 
 
 

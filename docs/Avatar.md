@@ -23,6 +23,7 @@
 |**listingDate** | **String** |  |  |
 |**lock** | **Boolean** |  |  [optional] |
 |**lowestPrice** | **Integer** |  |  [optional] |
+|**majorUpdatedAt** | **OffsetDateTime** |  |  |
 |**name** | **String** |  |  |
 |**pendingUpload** | **Boolean** |  |  [optional] |
 |**performance** | [**AvatarPerformance**](AvatarPerformance.md) |  |  |

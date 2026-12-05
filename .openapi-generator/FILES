@@ -245,6 +245,9 @@ docs/GroupAuditLogGroupUserBan.md
 docs/GroupAuditLogGroupUserUnban.md
 docs/GroupAuditLogIntegerChange.md
 docs/GroupAuditLogJoinStateChange.md
+docs/GroupAuditLogNameplateAnchorChange.md
+docs/GroupAuditLogNullableFileIDChange.md
+docs/GroupAuditLogNullableIntegerChange.md
 docs/GroupAuditLogStringChange.md
 docs/GroupAuditLogStringListChange.md
 docs/GroupAuditLogUnknown.md
@@ -263,6 +266,8 @@ docs/GroupMemberLimitedUser.md
 docs/GroupMemberSearchResponse.md
 docs/GroupMemberStatus.md
 docs/GroupMyMember.md
+docs/GroupNameplate.md
+docs/GroupNameplateAnchor.md
 docs/GroupPermission.md
 docs/GroupPermissions.md
 docs/GroupPost.md
@@ -435,7 +440,6 @@ docs/NotificationV2DetailsBoop.md
 docs/NotificationV2GroupAnnouncement.md
 docs/NotificationV2GroupInvite.md
 docs/NotificationV2Response.md
-docs/NotificationV2Type.md
 docs/NotificationV2Unknown.md
 docs/NotificationVoteToKick.md
 docs/NotificationsApi.md
@@ -590,6 +594,7 @@ docs/UpdateUserRequest.md
 docs/UpdateWorldRequest.md
 docs/UpdateWorldRequestMetadata.md
 docs/UploadGalleryImageRequest.md
+docs/UploadGroupNameplateImageRequest.md
 docs/UploadIconRequest.md
 docs/UploadImageRequest.md
 docs/UploadPrintRequest.md
@@ -970,6 +975,9 @@ src/main/java/io/github/vrchatapi/model/GroupAuditLogGroupUserBan.java
 src/main/java/io/github/vrchatapi/model/GroupAuditLogGroupUserUnban.java
 src/main/java/io/github/vrchatapi/model/GroupAuditLogIntegerChange.java
 src/main/java/io/github/vrchatapi/model/GroupAuditLogJoinStateChange.java
+src/main/java/io/github/vrchatapi/model/GroupAuditLogNameplateAnchorChange.java
+src/main/java/io/github/vrchatapi/model/GroupAuditLogNullableFileIDChange.java
+src/main/java/io/github/vrchatapi/model/GroupAuditLogNullableIntegerChange.java
 src/main/java/io/github/vrchatapi/model/GroupAuditLogStringChange.java
 src/main/java/io/github/vrchatapi/model/GroupAuditLogStringListChange.java
 src/main/java/io/github/vrchatapi/model/GroupAuditLogUnknown.java
@@ -988,6 +996,8 @@ src/main/java/io/github/vrchatapi/model/GroupMemberLimitedUser.java
 src/main/java/io/github/vrchatapi/model/GroupMemberSearchResponse.java
 src/main/java/io/github/vrchatapi/model/GroupMemberStatus.java
 src/main/java/io/github/vrchatapi/model/GroupMyMember.java
+src/main/java/io/github/vrchatapi/model/GroupNameplate.java
+src/main/java/io/github/vrchatapi/model/GroupNameplateAnchor.java
 src/main/java/io/github/vrchatapi/model/GroupPermission.java
 src/main/java/io/github/vrchatapi/model/GroupPermissions.java
 src/main/java/io/github/vrchatapi/model/GroupPost.java
@@ -1154,7 +1164,6 @@ src/main/java/io/github/vrchatapi/model/NotificationV2DetailsBoop.java
 src/main/java/io/github/vrchatapi/model/NotificationV2GroupAnnouncement.java
 src/main/java/io/github/vrchatapi/model/NotificationV2GroupInvite.java
 src/main/java/io/github/vrchatapi/model/NotificationV2Response.java
-src/main/java/io/github/vrchatapi/model/NotificationV2Type.java
 src/main/java/io/github/vrchatapi/model/NotificationV2Unknown.java
 src/main/java/io/github/vrchatapi/model/NotificationVoteToKick.java
 src/main/java/io/github/vrchatapi/model/OAuthRedirectCode.java
@@ -1305,6 +1314,7 @@ src/main/java/io/github/vrchatapi/model/UpdateUserRequest.java
 src/main/java/io/github/vrchatapi/model/UpdateWorldRequest.java
 src/main/java/io/github/vrchatapi/model/UpdateWorldRequestMetadata.java
 src/main/java/io/github/vrchatapi/model/UploadGalleryImageRequest.java
+src/main/java/io/github/vrchatapi/model/UploadGroupNameplateImageRequest.java
 src/main/java/io/github/vrchatapi/model/UploadIconRequest.java
 src/main/java/io/github/vrchatapi/model/UploadImageRequest.java
 src/main/java/io/github/vrchatapi/model/UploadPrintRequest.java
