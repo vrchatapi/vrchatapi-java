@@ -556,7 +556,7 @@ public class Example {
 
     MiscellaneousApi apiInstance = new MiscellaneousApi(defaultClient);
     List<String> require = Arrays.asList(); // List<String> | Filter by tags. An entry needs all of them.
-    List<String> include = Arrays.asList(); // List<String> | Filter by tags. An entry needs at least one of them. An empty `include` filters nothing.
+    List<String> include = Arrays.asList(); // List<String> | Filter by tags. An entry needs at least one of them.
     Boolean discover = true; // Boolean | 
     try {
       List<InfoPush> result = apiInstance.getInfoPush(require, include, discover);
@@ -577,7 +577,7 @@ public class Example {
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
 | **require** | [**List&lt;String&gt;**](String.md)| Filter by tags. An entry needs all of them. | |
-| **include** | [**List&lt;String&gt;**](String.md)| Filter by tags. An entry needs at least one of them. An empty &#x60;include&#x60; filters nothing. | |
+| **include** | [**List&lt;String&gt;**](String.md)| Filter by tags. An entry needs at least one of them. | |
 | **discover** | **Boolean**|  | [optional] |
 
 ### Return type

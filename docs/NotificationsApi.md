@@ -608,7 +608,7 @@ public class Example {
     //authCookie.setApiKeyPrefix("Token");
 
     NotificationsApi apiInstance = new NotificationsApi(defaultClient);
-    Integer limit = 56; // Integer | The maximum number of entries to get.
+    Integer limit = 56; // Integer | The maximum number of notifications to get. The route returns no more than one page, and takes no offset.
     try {
       List<NotificationV2> result = apiInstance.getNotificationV2s(limit);
       System.out.println(result);
@@ -627,7 +627,7 @@ public class Example {
 
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
-| **limit** | **Integer**| The maximum number of entries to get. | [optional] |
+| **limit** | **Integer**| The maximum number of notifications to get. The route returns no more than one page, and takes no offset. | [optional] |
 
 ### Return type
 
@@ -646,6 +646,7 @@ public class Example {
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** | Returns a list of NotificationV2 objects. |  -  |
+| **400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
 
 <a id="getNotifications"></a>
