@@ -7,7 +7,7 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**ageVerificationStatus** | **AgeVerificationStatus** |  |  [optional] |
+|**ageVerificationStatus** | [**AgeVerificationStatus**](AgeVerificationStatus.md) |  |  [optional] |
 |**ageVerified** | **Boolean** | &#x60;true&#x60; if, user is age verified (not 18+). |  [optional] |
 |**backgroundGradientBottom** | **String** | A &#x60;Color&#x60;, or an empty string. |  [optional] |
 |**backgroundGradientTop** | **String** | A &#x60;Color&#x60;, or an empty string. |  [optional] |
