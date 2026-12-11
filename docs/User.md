@@ -11,7 +11,7 @@
 |**acceptedTOSVersion** | **Integer** |  |  [optional] |
 |**accountDeletionDate** | **String** |  |  [optional] |
 |**accountDeletionLog** | **List&lt;Object&gt;** |  |  [optional] |
-|**ageVerificationStatus** | [**AgeVerificationStatus**](AgeVerificationStatus.md) |  |  |
+|**ageVerificationStatus** | **AgeVerificationStatus** |  |  |
 |**ageVerified** | **Boolean** | &#x60;true&#x60; if, user is age verified (not 18+). |  |
 |**allowAvatarCopying** | **Boolean** |  |  |
 |**appleDetails** | **Object** | Details of an account on another service linked to this one. |  [optional] |

@@ -8,7 +8,7 @@ User object received when querying your own instance
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
-|**ageVerificationStatus** | [**AgeVerificationStatus**](AgeVerificationStatus.md) |  |  |
+|**ageVerificationStatus** | **AgeVerificationStatus** |  |  |
 |**ageVerified** | **Boolean** | &#x60;true&#x60; if, user is age verified (not 18+). |  |
 |**allowAvatarCopying** | **Boolean** |  |  |
 |**bio** | **String** |  |  [optional] |
