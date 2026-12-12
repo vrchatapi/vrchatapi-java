@@ -9,7 +9,5 @@
 
 * `hidden` (value: `"hidden"`)
 
-* `verified` (value: `"verified"`)
-
 
 
