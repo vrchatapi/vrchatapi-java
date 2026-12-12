@@ -653,9 +653,7 @@ docs/WebsocketInstanceQueueJoinedEncoded.md
 docs/WebsocketInstanceQueueReady.md
 docs/WebsocketInstanceQueueReadyEncoded.md
 docs/WebsocketMessage.md
-docs/WebsocketMessageError.md
 docs/WebsocketMessageUnknown.md
-docs/WebsocketMessageUntyped.md
 docs/WebsocketModifiedImageUpdate.md
 docs/WebsocketModifiedImageUpdateEncoded.md
 docs/WebsocketNotification.md
@@ -1372,9 +1370,7 @@ src/main/java/io/github/vrchatapi/model/WebsocketInstanceQueueJoinedEncoded.java
 src/main/java/io/github/vrchatapi/model/WebsocketInstanceQueueReady.java
 src/main/java/io/github/vrchatapi/model/WebsocketInstanceQueueReadyEncoded.java
 src/main/java/io/github/vrchatapi/model/WebsocketMessage.java
-src/main/java/io/github/vrchatapi/model/WebsocketMessageError.java
 src/main/java/io/github/vrchatapi/model/WebsocketMessageUnknown.java
-src/main/java/io/github/vrchatapi/model/WebsocketMessageUntyped.java
 src/main/java/io/github/vrchatapi/model/WebsocketModifiedImageUpdate.java
 src/main/java/io/github/vrchatapi/model/WebsocketModifiedImageUpdateEncoded.java
 src/main/java/io/github/vrchatapi/model/WebsocketNotification.java
