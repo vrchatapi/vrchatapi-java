@@ -35,6 +35,7 @@ docs/Agreement.md
 docs/AgreementCode.md
 docs/AgreementRequest.md
 docs/AgreementStatus.md
+docs/AssignedPermissions.md
 docs/AuthenticationApi.md
 docs/Avatar.md
 docs/AvatarList.md
@@ -75,6 +76,7 @@ docs/CalendarEventUserInterest.md
 docs/ChangeUserTagsRequest.md
 docs/ChangeWorldTagsRequest.md
 docs/CheckDeviceCodeRequest.md
+docs/CondensedPermissionsValue.md
 docs/ContentFilter.md
 docs/CosmeticItemType.md
 docs/CreateAvatarModerationRequest.md
@@ -137,12 +139,14 @@ docs/EconomyPayoutEligibility.md
 docs/EconomyPayoutList.md
 docs/EconomyPayoutStatus.md
 docs/EconomyStatus.md
+docs/EconomySubscription.md
 docs/EditPrintRequest.md
 docs/EmojiID.md
 docs/EquipInventoryItemRequest.md
 docs/Error.md
 docs/Favorite.md
 docs/FavoriteGroup.md
+docs/FavoriteGroupAvatar.md
 docs/FavoriteGroupContents.md
 docs/FavoriteGroupContentsItem.md
 docs/FavoriteGroupContentsItemAvatar.md
@@ -283,6 +287,7 @@ docs/GroupTransferable.md
 docs/GroupTransferableRequirements.md
 docs/GroupUserVisibility.md
 docs/GroupsApi.md
+docs/HeldLicense.md
 docs/HypeTrain.md
 docs/HypeTrainLevel.md
 docs/ImageAnimationStyle.md
@@ -567,6 +572,7 @@ docs/TwoFactorAuthType.md
 docs/TwoFactorEmailCode.md
 docs/TwoFactorRecoveryCode.md
 docs/TwoFactorRecoveryCodes.md
+docs/UnavailableAvatar.md
 docs/UnavailableWorld.md
 docs/UnityPackage.md
 docs/UpdateAssetReviewNotesRequest.md
@@ -686,6 +692,7 @@ docs/WebsocketUserUpdateEncoded.md
 docs/WebsocketUserUpdateUser.md
 docs/World.md
 docs/WorldFavoriteList.md
+docs/WorldFeedback.md
 docs/WorldMetadata.md
 docs/WorldMetadataValue.md
 docs/WorldPublishStatus.md
@@ -772,6 +779,7 @@ src/main/java/io/github/vrchatapi/model/Agreement.java
 src/main/java/io/github/vrchatapi/model/AgreementCode.java
 src/main/java/io/github/vrchatapi/model/AgreementRequest.java
 src/main/java/io/github/vrchatapi/model/AgreementStatus.java
+src/main/java/io/github/vrchatapi/model/AssignedPermissions.java
 src/main/java/io/github/vrchatapi/model/Avatar.java
 src/main/java/io/github/vrchatapi/model/AvatarList.java
 src/main/java/io/github/vrchatapi/model/AvatarModeration.java
@@ -809,6 +817,7 @@ src/main/java/io/github/vrchatapi/model/CalendarEventUserInterest.java
 src/main/java/io/github/vrchatapi/model/ChangeUserTagsRequest.java
 src/main/java/io/github/vrchatapi/model/ChangeWorldTagsRequest.java
 src/main/java/io/github/vrchatapi/model/CheckDeviceCodeRequest.java
+src/main/java/io/github/vrchatapi/model/CondensedPermissionsValue.java
 src/main/java/io/github/vrchatapi/model/ContentFilter.java
 src/main/java/io/github/vrchatapi/model/CosmeticItemType.java
 src/main/java/io/github/vrchatapi/model/CreateAvatarModerationRequest.java
@@ -870,12 +879,14 @@ src/main/java/io/github/vrchatapi/model/EconomyPayoutEligibility.java
 src/main/java/io/github/vrchatapi/model/EconomyPayoutList.java
 src/main/java/io/github/vrchatapi/model/EconomyPayoutStatus.java
 src/main/java/io/github/vrchatapi/model/EconomyStatus.java
+src/main/java/io/github/vrchatapi/model/EconomySubscription.java
 src/main/java/io/github/vrchatapi/model/EditPrintRequest.java
 src/main/java/io/github/vrchatapi/model/EmojiID.java
 src/main/java/io/github/vrchatapi/model/EquipInventoryItemRequest.java
 src/main/java/io/github/vrchatapi/model/Error.java
 src/main/java/io/github/vrchatapi/model/Favorite.java
 src/main/java/io/github/vrchatapi/model/FavoriteGroup.java
+src/main/java/io/github/vrchatapi/model/FavoriteGroupAvatar.java
 src/main/java/io/github/vrchatapi/model/FavoriteGroupContents.java
 src/main/java/io/github/vrchatapi/model/FavoriteGroupContentsItem.java
 src/main/java/io/github/vrchatapi/model/FavoriteGroupContentsItemAvatar.java
@@ -1012,6 +1023,7 @@ src/main/java/io/github/vrchatapi/model/GroupSearchSort.java
 src/main/java/io/github/vrchatapi/model/GroupTransferable.java
 src/main/java/io/github/vrchatapi/model/GroupTransferableRequirements.java
 src/main/java/io/github/vrchatapi/model/GroupUserVisibility.java
+src/main/java/io/github/vrchatapi/model/HeldLicense.java
 src/main/java/io/github/vrchatapi/model/HypeTrain.java
 src/main/java/io/github/vrchatapi/model/HypeTrainLevel.java
 src/main/java/io/github/vrchatapi/model/ImageAnimationStyle.java
@@ -1287,6 +1299,7 @@ src/main/java/io/github/vrchatapi/model/TwoFactorAuthType.java
 src/main/java/io/github/vrchatapi/model/TwoFactorEmailCode.java
 src/main/java/io/github/vrchatapi/model/TwoFactorRecoveryCode.java
 src/main/java/io/github/vrchatapi/model/TwoFactorRecoveryCodes.java
+src/main/java/io/github/vrchatapi/model/UnavailableAvatar.java
 src/main/java/io/github/vrchatapi/model/UnavailableWorld.java
 src/main/java/io/github/vrchatapi/model/UnityPackage.java
 src/main/java/io/github/vrchatapi/model/UpdateAssetReviewNotesRequest.java
@@ -1405,6 +1418,7 @@ src/main/java/io/github/vrchatapi/model/WebsocketUserUpdateEncoded.java
 src/main/java/io/github/vrchatapi/model/WebsocketUserUpdateUser.java
 src/main/java/io/github/vrchatapi/model/World.java
 src/main/java/io/github/vrchatapi/model/WorldFavoriteList.java
+src/main/java/io/github/vrchatapi/model/WorldFeedback.java
 src/main/java/io/github/vrchatapi/model/WorldMetadata.java
 src/main/java/io/github/vrchatapi/model/WorldMetadataValue.java
 src/main/java/io/github/vrchatapi/model/WorldPublishStatus.java

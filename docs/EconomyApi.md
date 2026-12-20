@@ -21,6 +21,7 @@ All URIs are relative to *https://api.vrchat.cloud/api/1*
 | [**getEconomyStatus**](EconomyApi.md#getEconomyStatus) | **GET** /economy/status | Get Economy Status |
 | [**getEconomySubscriptions**](EconomyApi.md#getEconomySubscriptions) | **GET** /economy/subscriptions | List Economy Subscriptions |
 | [**getLicenseGroup**](EconomyApi.md#getLicenseGroup) | **GET** /licenseGroups/{licenseGroupId} | Get License Group |
+| [**getLicenses**](EconomyApi.md#getLicenses) | **GET** /licenses | Get Licenses |
 | [**getProductListing**](EconomyApi.md#getProductListing) | **GET** /listing/{productId} | Get Product Listing |
 | [**getProductListingAlternate**](EconomyApi.md#getProductListingAlternate) | **GET** /products/{productId} | Get Product Listing (alternate) |
 | [**getProductListingProducts**](EconomyApi.md#getProductListingProducts) | **GET** /listing/{productId}/products | Get Product Listing Products |
@@ -1098,7 +1099,7 @@ This endpoint does not need any parameter.
 
 <a id="getEconomySubscriptions"></a>
 # **getEconomySubscriptions**
-> List&lt;Object&gt; getEconomySubscriptions(subscriberId, n, offset)
+> List&lt;EconomySubscription&gt; getEconomySubscriptions(subscriberId, n, offset)
 
 List Economy Subscriptions
 
@@ -1130,7 +1131,7 @@ public class Example {
     Integer n = 60; // Integer | The number of objects to return.
     Integer offset = 56; // Integer | A zero-based offset from the default object sorting from where search results start.
     try {
-      List<Object> result = apiInstance.getEconomySubscriptions(subscriberId, n, offset);
+      List<EconomySubscription> result = apiInstance.getEconomySubscriptions(subscriberId, n, offset);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling EconomyApi#getEconomySubscriptions");
@@ -1153,7 +1154,7 @@ public class Example {
 
 ### Return type
 
-**List&lt;Object&gt;**
+[**List&lt;EconomySubscription&gt;**](EconomySubscription.md)
 
 ### Authorization
 
@@ -1167,7 +1168,7 @@ public class Example {
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-| **200** |  |  -  |
+| **200** | Returns the subscriber&#39;s economy subscriptions. |  -  |
 | **400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
 | **403** | Error response when requesting another user&#39;s economy subscriptions. |  -  |
@@ -1242,9 +1243,97 @@ public class Example {
 | **200** |  |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
 
+<a id="getLicenses"></a>
+# **getLicenses**
+> List&lt;HeldLicense&gt; getLicenses(forAction, forId, forType, isActive, licenseHolder, licenseHolderId, ownerId, n, offset)
+
+Get Licenses
+
+Returns licenses by owner, holder, or what they are for.
+
+### Example
+```java
+// Import classes:
+import io.github.vrchatapi.ApiClient;
+import io.github.vrchatapi.ApiException;
+import io.github.vrchatapi.Configuration;
+import io.github.vrchatapi.auth.*;
+import io.github.vrchatapi.models.*;
+import io.github.vrchatapi.api.EconomyApi;
+
+public class Example {
+  public static void main(String[] args) {
+    ApiClient defaultClient = Configuration.getDefaultApiClient();
+    defaultClient.setBasePath("https://api.vrchat.cloud/api/1");
+    
+    // Configure API key authorization: authCookie
+    ApiKeyAuth authCookie = (ApiKeyAuth) defaultClient.getAuthentication("authCookie");
+    authCookie.setApiKey("YOUR API KEY");
+    // Uncomment the following line to set a prefix for the API key, e.g. "Token" (defaults to null)
+    //authCookie.setApiKeyPrefix("Token");
+
+    EconomyApi apiInstance = new EconomyApi(defaultClient);
+    LicenseAction forAction = LicenseAction.fromValue("have"); // LicenseAction | 
+    String forId = "forId_example"; // String | The ID of what the license is for, of the type given by `forType`.
+    LicenseType forType = LicenseType.fromValue("avatar"); // LicenseType | 
+    Boolean isActive = true; // Boolean | 
+    String licenseHolder = "licenseHolder_example"; // String | Set to `me` to list the current user's licenses.
+    String licenseHolderId = "licenseHolderId_example"; // String | 
+    String ownerId = "ownerId_example"; // String | 
+    Integer n = 60; // Integer | The number of objects to return.
+    Integer offset = 56; // Integer | A zero-based offset from the default object sorting from where search results start.
+    try {
+      List<HeldLicense> result = apiInstance.getLicenses(forAction, forId, forType, isActive, licenseHolder, licenseHolderId, ownerId, n, offset);
+      System.out.println(result);
+    } catch (ApiException e) {
+      System.err.println("Exception when calling EconomyApi#getLicenses");
+      System.err.println("Status code: " + e.getCode());
+      System.err.println("Reason: " + e.getResponseBody());
+      System.err.println("Response headers: " + e.getResponseHeaders());
+      e.printStackTrace();
+    }
+  }
+}
+```
+
+### Parameters
+
+| Name | Type | Description  | Notes |
+|------------- | ------------- | ------------- | -------------|
+| **forAction** | [**LicenseAction**](.md)|  | [optional] [enum: have, interest, wear] |
+| **forId** | **String**| The ID of what the license is for, of the type given by &#x60;forType&#x60;. | [optional] |
+| **forType** | [**LicenseType**](.md)|  | [optional] [enum: avatar, item, licenseGroup, permission, product, role] |
+| **isActive** | **Boolean**|  | [optional] |
+| **licenseHolder** | **String**| Set to &#x60;me&#x60; to list the current user&#39;s licenses. | [optional] |
+| **licenseHolderId** | **String**|  | [optional] |
+| **ownerId** | **String**|  | [optional] |
+| **n** | **Integer**| The number of objects to return. | [optional] [default to 60] |
+| **offset** | **Integer**| A zero-based offset from the default object sorting from where search results start. | [optional] |
+
+### Return type
+
+[**List&lt;HeldLicense&gt;**](HeldLicense.md)
+
+### Authorization
+
+[authCookie](../README.md#authCookie)
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: application/json, text/plain
+
+### HTTP response details
+| Status code | Description | Response headers |
+|-------------|-------------|------------------|
+| **200** | Returns the licenses that match the query. |  -  |
+| **400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
+| **401** | Error response due to missing auth cookie. |  -  |
+| **403** | Error response when the query names none of &#x60;ownerId&#x60;, &#x60;licenseHolderId&#x60;, &#x60;licenseHolder&#x60; or &#x60;forId&#x60;. |  -  |
+
 <a id="getProductListing"></a>
 # **getProductListing**
-> ProductListing getProductListing(productId, hydrate)
+> ProductListing getProductListing(productId, hydrateProducts, hydrateStores, hydrate)
 
 Get Product Listing
 
@@ -1273,9 +1362,11 @@ public class Example {
 
     EconomyApi apiInstance = new EconomyApi(defaultClient);
     String productId = "productId_example"; // String | Must be a valid product ID.
+    Boolean hydrateProducts = true; // Boolean | Include each listing's products in its `hydratedProducts`.
+    Boolean hydrateStores = true; // Boolean | 
     Boolean hydrate = true; // Boolean | Populates some fields and changes types of others for certain objects.
     try {
-      ProductListing result = apiInstance.getProductListing(productId, hydrate);
+      ProductListing result = apiInstance.getProductListing(productId, hydrateProducts, hydrateStores, hydrate);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling EconomyApi#getProductListing");
@@ -1293,6 +1384,8 @@ public class Example {
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
 | **productId** | **String**| Must be a valid product ID. | |
+| **hydrateProducts** | **Boolean**| Include each listing&#39;s products in its &#x60;hydratedProducts&#x60;. | [optional] |
+| **hydrateStores** | **Boolean**|  | [optional] |
 | **hydrate** | **Boolean**| Populates some fields and changes types of others for certain objects. | [optional] |
 
 ### Return type
@@ -1312,6 +1405,7 @@ public class Example {
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** |  |  -  |
+| **400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
 
 <a id="getProductListingAlternate"></a>
@@ -2087,7 +2181,7 @@ public class Example {
     String storeId = "storeId_example"; // String | 
     Boolean hydrateContext = true; // Boolean | 
     Boolean hydrateListings = true; // Boolean | Listings fields will be populated.
-    Boolean hydrateProducts = true; // Boolean | Products fields will be populated.
+    Boolean hydrateProducts = true; // Boolean | Include each listing's products in its `hydratedProducts`.
     try {
       Store result = apiInstance.getStore(storeId, hydrateContext, hydrateListings, hydrateProducts);
       System.out.println(result);
@@ -2109,7 +2203,7 @@ public class Example {
 | **storeId** | **String**|  | |
 | **hydrateContext** | **Boolean**|  | [optional] |
 | **hydrateListings** | **Boolean**| Listings fields will be populated. | [optional] |
-| **hydrateProducts** | **Boolean**| Products fields will be populated. | [optional] |
+| **hydrateProducts** | **Boolean**| Include each listing&#39;s products in its &#x60;hydratedProducts&#x60;. | [optional] |
 
 ### Return type
 

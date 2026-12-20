@@ -16,7 +16,7 @@
 |**gradientStart** | **String** | Six hexadecimal digits, without a leading &#x60;#&#x60;. |  [optional] |
 |**imageUrl** | **String** |  |  [optional] |
 |**inventoryItemsToInstantiate** | **List&lt;String&gt;** | Only in bundles |  [optional] |
-|**maskTag** | **String** |  |  [optional] |
+|**maskTag** | **ImageMask** |  |  [optional] |
 |**propId** | **String** |  |  [optional] |
 |**propKind** | **Integer** |  |  [optional] |
 |**viewfinderBundleId** | **String** |  |  [optional] |

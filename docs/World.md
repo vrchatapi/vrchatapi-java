@@ -30,6 +30,7 @@
 |**namespace** | **String** |  |  [optional] |
 |**occupants** | **Integer** | Will always be &#x60;0&#x60; when unauthenticated. |  [optional] |
 |**organization** | **String** |  |  |
+|**pendingUpload** | **Boolean** |  |  [optional] |
 |**popularity** | **Integer** |  |  |
 |**previewYoutubeId** | **String** |  |  [optional] |
 |**privateOccupants** | **Integer** | Will always be &#x60;0&#x60; when unauthenticated. |  [optional] |

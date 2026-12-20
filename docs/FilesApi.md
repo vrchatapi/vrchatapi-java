@@ -969,7 +969,7 @@ public class Example {
 
 <a id="getFiles"></a>
 # **getFiles**
-> List&lt;ModelFile&gt; getFiles(tag, userId, n, offset)
+> List&lt;ModelFile&gt; getFiles(galleryId, tag, userId, n, offset)
 
 List Files
 
@@ -997,12 +997,13 @@ public class Example {
     //authCookie.setApiKeyPrefix("Token");
 
     FilesApi apiInstance = new FilesApi(defaultClient);
+    String galleryId = "galleryId_example"; // String | The avatar whose gallery to list. Required when `tag` is `avatargallery`.
     String tag = "tag_example"; // String | Tag, for example \"icon\" or \"gallery\", not included by default.
     String userId = "userId_example"; // String | UserID, will always generate a 500 permission error.
     Integer n = 60; // Integer | The number of objects to return.
     Integer offset = 56; // Integer | A zero-based offset from the default object sorting from where search results start.
     try {
-      List<ModelFile> result = apiInstance.getFiles(tag, userId, n, offset);
+      List<ModelFile> result = apiInstance.getFiles(galleryId, tag, userId, n, offset);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling FilesApi#getFiles");
@@ -1019,6 +1020,7 @@ public class Example {
 
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
+| **galleryId** | **String**| The avatar whose gallery to list. Required when &#x60;tag&#x60; is &#x60;avatargallery&#x60;. | [optional] |
 | **tag** | **String**| Tag, for example \&quot;icon\&quot; or \&quot;gallery\&quot;, not included by default. | [optional] |
 | **userId** | **String**| UserID, will always generate a 500 permission error. | [optional] |
 | **n** | **Integer**| The number of objects to return. | [optional] [default to 60] |
@@ -1041,6 +1043,7 @@ public class Example {
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** |  |  -  |
+| **400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
 
 <a id="setGroupGalleryFileOrder"></a>

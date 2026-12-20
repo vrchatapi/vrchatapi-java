@@ -21,11 +21,11 @@ All URIs are relative to *https://api.vrchat.cloud/api/1*
 
 <a id="getAssignedPermissions"></a>
 # **getAssignedPermissions**
-> List&lt;Permission&gt; getAssignedPermissions()
+> AssignedPermissions getAssignedPermissions(condensed)
 
 Get Assigned Permissions
 
-Returns a list of all permissions currently granted by the user. Permissions are assigned e.g. by subscribing to VRC+.
+Returns the permissions granted to the current user.
 
 ### Example
 ```java
@@ -49,8 +49,9 @@ public class Example {
     //authCookie.setApiKeyPrefix("Token");
 
     MiscellaneousApi apiInstance = new MiscellaneousApi(defaultClient);
+    Boolean condensed = true; // Boolean | Return an object keyed by permission name instead of a list.
     try {
-      List<Permission> result = apiInstance.getAssignedPermissions();
+      AssignedPermissions result = apiInstance.getAssignedPermissions(condensed);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling MiscellaneousApi#getAssignedPermissions");
@@ -64,11 +65,14 @@ public class Example {
 ```
 
 ### Parameters
-This endpoint does not need any parameter.
+
+| Name | Type | Description  | Notes |
+|------------- | ------------- | ------------- | -------------|
+| **condensed** | **Boolean**| Return an object keyed by permission name instead of a list. | [optional] |
 
 ### Return type
 
-[**List&lt;Permission&gt;**](Permission.md)
+[**AssignedPermissions**](AssignedPermissions.md)
 
 ### Authorization
 
@@ -82,7 +86,7 @@ This endpoint does not need any parameter.
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-| **200** |  |  -  |
+| **200** | Returns the permissions granted to the current user. |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
 
 <a id="getBeta"></a>

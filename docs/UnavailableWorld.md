@@ -2,7 +2,7 @@
 
 # UnavailableWorld
 
-Stands in for a world the API will not describe. `name` and `authorName` are `???`, `imageUrl` is empty, and the counts are `0`.
+A world that is no longer available.
 
 ## Properties
 

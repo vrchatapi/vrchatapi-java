@@ -206,7 +206,7 @@ public class Example {
     Integer minimumRemainingMinutes = 56; // Integer | Filter for calendar event discovery.
     Integer upcomingOffsetMinutes = 56; // Integer | Filter for calendar event discovery.
     Integer n = 60; // Integer | The number of objects to return.
-    String nextCursor = "nextCursor_example"; // String | Cursor returned from previous calendar discovery queries (see nextCursor property of the schema CalendarEventDiscovery).
+    String nextCursor = "nextCursor_example"; // String | The `nextCursor` from the previous page.
     Boolean requireLinkedInstance = true; // Boolean | 
     CalendarEventDiscoverySort upcomingSort = CalendarEventDiscoverySort.fromValue("follows_descending"); // CalendarEventDiscoverySort | 
     try {
@@ -237,7 +237,7 @@ public class Example {
 | **minimumRemainingMinutes** | **Integer**| Filter for calendar event discovery. | [optional] |
 | **upcomingOffsetMinutes** | **Integer**| Filter for calendar event discovery. | [optional] |
 | **n** | **Integer**| The number of objects to return. | [optional] [default to 60] |
-| **nextCursor** | **String**| Cursor returned from previous calendar discovery queries (see nextCursor property of the schema CalendarEventDiscovery). | [optional] |
+| **nextCursor** | **String**| The &#x60;nextCursor&#x60; from the previous page. | [optional] |
 | **requireLinkedInstance** | **Boolean**|  | [optional] |
 | **upcomingSort** | [**CalendarEventDiscoverySort**](.md)|  | [optional] [enum: follows_descending, startTime_ascending, startTime_descending] |
 
@@ -705,7 +705,7 @@ public class Example {
 
 <a id="getGroupCalendarEvents"></a>
 # **getGroupCalendarEvents**
-> PaginatedCalendarEventList getGroupCalendarEvents(groupId, date, n, offset, limit, after, sort)
+> PaginatedCalendarEventList getGroupCalendarEvents(groupId, date, n, offset, limit, after, nextCursor, sort)
 
 List a group&#39;s calendar events
 
@@ -739,9 +739,10 @@ public class Example {
     Integer offset = 56; // Integer | A zero-based offset from the default object sorting from where search results start.
     Integer limit = 56; // Integer | The maximum number of entries to get.
     OffsetDateTime after = OffsetDateTime.now(); // OffsetDateTime | Only return events starting after this date.
+    String nextCursor = "nextCursor_example"; // String | The `nextCursor` from the previous page.
     String sort = "sort_example"; // String | 
     try {
-      PaginatedCalendarEventList result = apiInstance.getGroupCalendarEvents(groupId, date, n, offset, limit, after, sort);
+      PaginatedCalendarEventList result = apiInstance.getGroupCalendarEvents(groupId, date, n, offset, limit, after, nextCursor, sort);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling CalendarApi#getGroupCalendarEvents");
@@ -764,6 +765,7 @@ public class Example {
 | **offset** | **Integer**| A zero-based offset from the default object sorting from where search results start. | [optional] |
 | **limit** | **Integer**| The maximum number of entries to get. | [optional] |
 | **after** | **OffsetDateTime**| Only return events starting after this date. | [optional] |
+| **nextCursor** | **String**| The &#x60;nextCursor&#x60; from the previous page. | [optional] |
 | **sort** | **String**|  | [optional] |
 
 ### Return type
