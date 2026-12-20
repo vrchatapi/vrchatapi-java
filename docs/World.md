@@ -21,6 +21,7 @@
 |**heat** | **Integer** |  |  |
 |**id** | **String** | WorldID be \&quot;offline\&quot; on User profiles if you are not friends with that user. |  |
 |**imageUrl** | **String** |  |  |
+|**instanceNames** | **Map&lt;String, String&gt;** | The display name of each instance, keyed by instance ID. |  [optional] |
 |**instances** | **List&lt;List&lt;Object&gt;&gt;** | Will always be an empty list when unauthenticated. |  [optional] |
 |**isHypeTrainEligible** | **Boolean** |  |  [optional] |
 |**labsPublicationDate** | **String** |  |  |

@@ -794,7 +794,7 @@ public class Example {
 
 <a id="getRecentWorlds"></a>
 # **getRecentWorlds**
-> List&lt;LimitedWorld&gt; getRecentWorlds(featured, sort, n, order, offset, search, tag, notag, releaseStatus, maxUnityVersion, minUnityVersion, platform, userId)
+> List&lt;World&gt; getRecentWorlds(featured, sort, n, order, offset, search, tag, notag, releaseStatus, maxUnityVersion, minUnityVersion, platform, userId)
 
 List Recent Worlds
 
@@ -836,7 +836,7 @@ public class Example {
     String platform = "platform_example"; // String | The platform the asset supports.
     String userId = "userId_example"; // String | Target user to see information on, admin-only.
     try {
-      List<LimitedWorld> result = apiInstance.getRecentWorlds(featured, sort, n, order, offset, search, tag, notag, releaseStatus, maxUnityVersion, minUnityVersion, platform, userId);
+      List<World> result = apiInstance.getRecentWorlds(featured, sort, n, order, offset, search, tag, notag, releaseStatus, maxUnityVersion, minUnityVersion, platform, userId);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling WorldsApi#getRecentWorlds");
@@ -869,7 +869,7 @@ public class Example {
 
 ### Return type
 
-[**List&lt;LimitedWorld&gt;**](LimitedWorld.md)
+[**List&lt;World&gt;**](World.md)
 
 ### Authorization
 

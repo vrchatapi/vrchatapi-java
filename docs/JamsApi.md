@@ -231,7 +231,7 @@ public class Example {
 
 <a id="getJams"></a>
 # **getJams**
-> List&lt;Jam&gt; getJams(type)
+> List&lt;Jam&gt; getJams(type, states)
 
 Show jams list
 
@@ -260,8 +260,9 @@ public class Example {
 
     JamsApi apiInstance = new JamsApi(defaultClient);
     String type = "type_example"; // String | Only show jams of this type (`avatar` or `world`).
+    List<JamState> states = Arrays.asList(); // List<JamState> | Only show jams in one of these states.
     try {
-      List<Jam> result = apiInstance.getJams(type);
+      List<Jam> result = apiInstance.getJams(type, states);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling JamsApi#getJams");
@@ -279,6 +280,7 @@ public class Example {
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
 | **type** | **String**| Only show jams of this type (&#x60;avatar&#x60; or &#x60;world&#x60;). | [optional] |
+| **states** | [**List&lt;JamState&gt;**](JamState.md)| Only show jams in one of these states. | [optional] |
 
 ### Return type
 
@@ -297,6 +299,7 @@ public class Example {
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
 | **200** |  |  -  |
+| **400** | The request failed validation. VRChat validates the request before it looks up the resource, so this response is returned even when the ID in the path does not exist. The message names the offending field or parameter. |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
 
 <a id="submitJamContent"></a>

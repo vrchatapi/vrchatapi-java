@@ -354,6 +354,7 @@ docs/InstanceDiscoveryCapacityLimit.md
 docs/InstanceDiscoveryMode.md
 docs/InstanceDiscoveryPlatform.md
 docs/InstanceDiscoveryWorldPool.md
+docs/InstanceFriendOccupant.md
 docs/InstanceHypeTrain.md
 docs/InstanceOptions.md
 docs/InstancePlatforms.md
@@ -385,6 +386,7 @@ docs/InviteRequest.md
 docs/InviteResponse.md
 docs/InviteUserWithPhotoRequest.md
 docs/Jam.md
+docs/JamState.md
 docs/JamStateChangeDates.md
 docs/JamSubmission.md
 docs/JamsApi.md
@@ -1081,6 +1083,7 @@ src/main/java/io/github/vrchatapi/model/InstanceDiscoveryCapacityLimit.java
 src/main/java/io/github/vrchatapi/model/InstanceDiscoveryMode.java
 src/main/java/io/github/vrchatapi/model/InstanceDiscoveryPlatform.java
 src/main/java/io/github/vrchatapi/model/InstanceDiscoveryWorldPool.java
+src/main/java/io/github/vrchatapi/model/InstanceFriendOccupant.java
 src/main/java/io/github/vrchatapi/model/InstanceHypeTrain.java
 src/main/java/io/github/vrchatapi/model/InstanceOptions.java
 src/main/java/io/github/vrchatapi/model/InstancePlatforms.java
@@ -1109,6 +1112,7 @@ src/main/java/io/github/vrchatapi/model/InviteRequest.java
 src/main/java/io/github/vrchatapi/model/InviteResponse.java
 src/main/java/io/github/vrchatapi/model/InviteUserWithPhotoRequest.java
 src/main/java/io/github/vrchatapi/model/Jam.java
+src/main/java/io/github/vrchatapi/model/JamState.java
 src/main/java/io/github/vrchatapi/model/JamStateChangeDates.java
 src/main/java/io/github/vrchatapi/model/JamSubmission.java
 src/main/java/io/github/vrchatapi/model/JoinGroupRequest.java
