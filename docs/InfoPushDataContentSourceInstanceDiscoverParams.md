@@ -11,6 +11,7 @@
 |**boost** | **List&lt;InstanceDiscoveryBoost&gt;** |  |  [optional] |
 |**capacityLimit** | **InstanceDiscoveryCapacityLimit** |  |  [optional] |
 |**groupHosted** | **Boolean** |  |  [optional] |
+|**groupId** | **List&lt;String&gt;** |  |  [optional] |
 |**maxOccupants** | **Integer** |  |  [optional] |
 |**minOccupants** | **Integer** |  |  [optional] |
 |**minSpotsLeft** | **Integer** |  |  [optional] |
