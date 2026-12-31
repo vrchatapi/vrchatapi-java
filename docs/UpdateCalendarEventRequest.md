@@ -7,6 +7,7 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**accessType** | **CalendarEventAccess** |  |  [optional] |
 |**category** | **String** |  |  [optional] |
 |**closeInstanceAfterEndMinutes** | **Integer** |  |  [optional] |
 |**description** | **String** |  |  [optional] |

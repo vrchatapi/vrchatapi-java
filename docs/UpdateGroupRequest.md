@@ -7,6 +7,7 @@
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**allowGroupJoinPrompt** | **Boolean** |  |  [optional] |
 |**bannerId** | **String** |  |  [optional] |
 |**description** | **String** |  |  [optional] |
 |**iconId** | **String** |  |  [optional] |

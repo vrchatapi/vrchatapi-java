@@ -605,7 +605,7 @@ public class Example {
 
 <a id="getInfoPushContent"></a>
 # **getInfoPushContent**
-> InfoPushContent getInfoPushContent(entryId, n, nextCursor)
+> InfoPushContent getInfoPushContent(entryId, n, nextCursor, languageCode)
 
 Get Content Shelf Results
 
@@ -636,8 +636,9 @@ public class Example {
     String entryId = "entryId_example"; // String | The ID of a `ContentShelf` entry.
     Integer n = 56; // Integer | The number of results to return. Only a content source with `pagination` pages.
     String nextCursor = "nextCursor_example"; // String | The `nextCursor` of the previous page. Only a content source with `pagination` pages.
+    String languageCode = "languageCode_example"; // String | 
     try {
-      InfoPushContent result = apiInstance.getInfoPushContent(entryId, n, nextCursor);
+      InfoPushContent result = apiInstance.getInfoPushContent(entryId, n, nextCursor, languageCode);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling MiscellaneousApi#getInfoPushContent");
@@ -657,6 +658,7 @@ public class Example {
 | **entryId** | **String**| The ID of a &#x60;ContentShelf&#x60; entry. | |
 | **n** | **Integer**| The number of results to return. Only a content source with &#x60;pagination&#x60; pages. | [optional] |
 | **nextCursor** | **String**| The &#x60;nextCursor&#x60; of the previous page. Only a content source with &#x60;pagination&#x60; pages. | [optional] |
+| **languageCode** | **String**|  | [optional] |
 
 ### Return type
 
