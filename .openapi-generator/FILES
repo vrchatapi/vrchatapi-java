@@ -111,6 +111,7 @@ docs/CurrentUser.md
 docs/CurrentUserLoginResponse.md
 docs/CurrentUserPresence.md
 docs/DeclineGroupInviteRequest.md
+docs/DeleteImpostorResult.md
 docs/DeveloperType.md
 docs/DeviceAuthApproveRequest.md
 docs/DeviceAuthApproveResponse.md
@@ -852,6 +853,7 @@ src/main/java/io/github/vrchatapi/model/CurrentUser.java
 src/main/java/io/github/vrchatapi/model/CurrentUserLoginResponse.java
 src/main/java/io/github/vrchatapi/model/CurrentUserPresence.java
 src/main/java/io/github/vrchatapi/model/DeclineGroupInviteRequest.java
+src/main/java/io/github/vrchatapi/model/DeleteImpostorResult.java
 src/main/java/io/github/vrchatapi/model/DeveloperType.java
 src/main/java/io/github/vrchatapi/model/DeviceAuthApproveRequest.java
 src/main/java/io/github/vrchatapi/model/DeviceAuthApproveResponse.java

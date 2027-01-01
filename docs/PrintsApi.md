@@ -17,7 +17,7 @@ All URIs are relative to *https://api.vrchat.cloud/api/1*
 
 Delete Print
 
-Returns a print.
+Deletes a print. The file holding its image is not deleted with it.
 
 ### Example
 ```java
@@ -77,8 +77,9 @@ null (empty response body)
 ### HTTP response details
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-| **200** | Empty response if successful |  -  |
+| **200** | The print is deleted. The response has no body. |  -  |
 | **401** | Error response due to missing auth cookie. |  -  |
+| **404** | Error response when no print has the requested ID. |  -  |
 
 <a id="editPrint"></a>
 # **editPrint**

@@ -164,7 +164,7 @@ public class Example {
 
 <a id="deleteImpostor"></a>
 # **deleteImpostor**
-> deleteImpostor(avatarId)
+> DeleteImpostorResult deleteImpostor(avatarId)
 
 Delete generated Impostor
 
@@ -194,7 +194,8 @@ public class Example {
     AvatarsApi apiInstance = new AvatarsApi(defaultClient);
     String avatarId = "avatarId_example"; // String | Must be a valid avatar ID.
     try {
-      apiInstance.deleteImpostor(avatarId);
+      DeleteImpostorResult result = apiInstance.deleteImpostor(avatarId);
+      System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling AvatarsApi#deleteImpostor");
       System.err.println("Status code: " + e.getCode());
@@ -214,7 +215,7 @@ public class Example {
 
 ### Return type
 
-null (empty response body)
+[**DeleteImpostorResult**](DeleteImpostorResult.md)
 
 ### Authorization
 
